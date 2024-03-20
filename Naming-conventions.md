@@ -1,0 +1,1 @@
+we are using the most up to date .NET naming conventions, available here : https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions
